@@ -1,0 +1,20 @@
+{
+    "1": {
+        "id": "1",
+        "nombre": "arroz",
+        "cantidad": 50,
+        "precio": 45.0
+    },
+    "2": {
+        "id": "2",
+        "nombre": "aceite",
+        "cantidad": 80,
+        "precio": 1.5
+    },
+    "3": {
+        "id": "3",
+        "nombre": "sal",
+        "cantidad": 50,
+        "precio": 0.75
+    }
+}
